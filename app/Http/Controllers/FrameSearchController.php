@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Throwable;
 
+
 /**
  * Frame search endpoints backed by the PostgreSQL connection (PG_* in .env).
  */
